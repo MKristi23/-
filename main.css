@@ -1,0 +1,73 @@
+body {
+            background-color: #000000; 
+            margin: 0;
+            padding: 0;
+            min-height: 100vh;
+        }
+body {
+            color: #fafafa; 
+            font-family: Arial, sans-serif;
+            font-size: 20px;
+        }
+.card-container {
+            display: flex;
+            flex-wrap: wrap; 
+            justify-content: space-between; 
+        }
+.card {
+            flex: 1 0 300px;
+            box-sizing: border-box;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 20px;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            margin: 10px;
+            background-color: #6fb7fa;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+            max-width: 100%;
+        }
+
+.card img {
+            width: 100%;
+            max-width: 400px;
+            height: 300px;
+            object-fit: cover;
+            border-radius: 5px;
+            margin-bottom: 10px;
+        }
+
+.card h2 {
+            font-size: 20px;
+            margin-bottom: 10px;
+        }
+
+.card p {
+            font-size: 14px;
+            line-height: 1.5;
+        }
+.blok {
+            flex: 1 0 100px;
+            box-sizing: border-box;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 20px;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+             margin: 0 auto;
+            background-color: #6fb7fa;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+            max-width: 500px;
+}
+.center-block {
+  width: 500px; /* Фиксированная ширина */
+  margin: 0 auto; /* Автоматические отступы слева/справа */
+  padding: 10px;
+  background-color: #000000;
+  border: 1px solid #ccc;
+        }
+.active{
+        background-color: #6fb7fa;
+    }
